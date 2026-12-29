@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Humanizer Lab</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand-wrap">
+        <img src="icons/icon-32.png" alt="AI Humanizer Lab" class="brand-icon" width="24" height="24" />
+        <div class="brand-text">
+          <span class="brand">AI Humanizer Lab</span>
+          <span class="brand-sub">Natural writing toolkit</span>
+        </div>
+      </div>
+      <!-- Self-hosted mode: unhide this and #run-api. Against the public site the
+           direct call is rejected by reCAPTCHA. -->
+      <button id="settings-toggle" class="icon-btn" title="Settings" aria-label="Settings" hidden>⚙</button>
+    </header>
+
+    <section id="settings" class="card hidden">
+      <label for="api-base">API base URL</label>
+      <input id="api-base" type="url" placeholder="https://aihumanizerlab.com" />
+      <p class="hint">
+        Direct API calls require a deployment without reCAPTCHA (for example, your own
+        self-hosted instance). Otherwise the extension opens the site with your text pre-filled.
+      </p>
+      <button id="settings-save" class="btn secondary">Save</button>
+    </section>
+
+    <section class="card editor-card">
+      <div class="editor-meta">
+        <p id="selection-status" class="status">Checking selection...</p>
+        <span id="word-count" class="badge">0 words</span>
+      </div>
+      <textarea id="text" rows="6" placeholder="Select text on the page, or paste it here..."></textarea>
+    </section>
+
+    <section class="controls">
+      <label for="tool" class="sr-label">Tool</label>
+      <div class="tool-grid" role="radiogroup" aria-label="Select tool">
+        <button type="button" class="tool-chip active" data-tool="humanize">Humanize</button>
+        <button type="button" class="tool-chip" data-tool="paraphrase">Paraphrase</button>
+        <button type="button" class="tool-chip" data-tool="detect">AI Detector</button>
+        <button type="button" class="tool-chip" data-tool="grammar">Grammar</button>
+      </div>
+      <select id="tool" class="hidden" aria-hidden="true" tabindex="-1">
+        <option value="humanize" selected>Humanize</option>
+        <option value="paraphrase">Paraphrase</option>
+        <option value="detect">AI Detector</option>
+        <option value="grammar">Grammar Checker</option>
+      </select>
+    </section>
+
+    <div class="row buttons">
+      <button id="run" class="btn primary">
+        <span>Open in AI Humanizer Lab</span>
+        <span aria-hidden="true">↗</span>
+      </button>
+      <button id="run-api" class="btn secondary" hidden>Direct API</button>
+    </div>
+
+    <section id="result" class="card hidden">
+      <div class="result-head">
+        <span class="label">Result</span>
+        <div class="row">
+          <button id="copy" class="btn small">Copy</button>
+          <button id="replace" class="btn small primary">Replace on page</button>
+        </div>
+      </div>
+      <textarea id="output" rows="6" readonly></textarea>
+    </section>
+
+    <p id="error" class="error hidden"></p>
+
+    <footer class="footer">
+      <span>Free, no sign-up required</span>
+      <a href="https://aihumanizerlab.com" target="_blank" rel="noopener noreferrer">aihumanizerlab.com</a>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

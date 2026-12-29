@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "AI Humanizer Lab: humanizador y detector de IA"
+  },
+  "extShortName": {
+    "message": "AI Humanizer"
+  },
+  "extDescription": {
+    "message": "Selecciona texto en cualquier página para humanizarlo, parafrasearlo, revisar la gramática o detectar IA."
+  },
+  "menuHumanize": {
+    "message": "Humanizar este texto"
+  },
+  "menuParaphrase": {
+    "message": "Parafrasear este texto"
+  },
+  "menuDetect": {
+    "message": "Detectar IA"
+  },
+  "menuGrammar": {
+    "message": "Revisar la gramática"
+  }
+}

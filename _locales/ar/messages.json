@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "AI Humanizer Lab: أنسنة وكشف نص الذكاء الاصطناعي"
+  },
+  "extShortName": {
+    "message": "AI Humanizer"
+  },
+  "extDescription": {
+    "message": "حدّد نصًا في أي صفحة لأنسنته أو إعادة صياغته أو تدقيقه أو كشف الذكاء الاصطناعي فيه."
+  },
+  "menuHumanize": {
+    "message": "أنسنة هذا النص"
+  },
+  "menuParaphrase": {
+    "message": "إعادة صياغة هذا النص"
+  },
+  "menuDetect": {
+    "message": "فحص الذكاء الاصطناعي"
+  },
+  "menuGrammar": {
+    "message": "تدقيق القواعد"
+  }
+}

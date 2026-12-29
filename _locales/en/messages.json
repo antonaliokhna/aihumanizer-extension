@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "AI Humanizer Lab: Humanizer, Detector, Grammar"
+  },
+  "extShortName": {
+    "message": "AI Humanizer"
+  },
+  "extDescription": {
+    "message": "Select text on any page to humanize, paraphrase, grammar-check or run AI detection with AI Humanizer Lab."
+  },
+  "menuHumanize": {
+    "message": "Humanize this text"
+  },
+  "menuParaphrase": {
+    "message": "Paraphrase this text"
+  },
+  "menuDetect": {
+    "message": "Check for AI"
+  },
+  "menuGrammar": {
+    "message": "Check grammar"
+  }
+}

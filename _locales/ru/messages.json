@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "AI Humanizer Lab: хуманайзер и детектор ИИ"
+  },
+  "extShortName": {
+    "message": "AI Humanizer"
+  },
+  "extDescription": {
+    "message": "Выделите текст на странице, чтобы очеловечить, перефразировать, проверить грамматику или найти следы ИИ."
+  },
+  "menuHumanize": {
+    "message": "Очеловечить этот текст"
+  },
+  "menuParaphrase": {
+    "message": "Перефразировать этот текст"
+  },
+  "menuDetect": {
+    "message": "Проверить на ИИ"
+  },
+  "menuGrammar": {
+    "message": "Проверить грамматику"
+  }
+}

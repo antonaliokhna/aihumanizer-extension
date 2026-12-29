@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "AI Humanizer Lab: KI-Humanizer und KI-Detektor"
+  },
+  "extShortName": {
+    "message": "AI Humanizer"
+  },
+  "extDescription": {
+    "message": "Text auf einer Seite markieren und humanisieren, umschreiben, auf Grammatik oder KI prüfen."
+  },
+  "menuHumanize": {
+    "message": "Diesen Text humanisieren"
+  },
+  "menuParaphrase": {
+    "message": "Diesen Text umschreiben"
+  },
+  "menuDetect": {
+    "message": "Auf KI prüfen"
+  },
+  "menuGrammar": {
+    "message": "Grammatik prüfen"
+  }
+}
