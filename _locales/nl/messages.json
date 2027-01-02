@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "AI Humanizer Lab: Humanizer, Detector, Grammatica"
+  },
+  "extShortName": {
+    "message": "AI Humanizer"
+  },
+  "extDescription": {
+    "message": "Selecteer tekst op elke pagina om deze natuurlijker te maken, te parafraseren, op grammatica te controleren of op AI te checken."
+  },
+  "menuHumanize": {
+    "message": "Maak deze tekst natuurlijker"
+  },
+  "menuParaphrase": {
+    "message": "Parafraseer deze tekst"
+  },
+  "menuDetect": {
+    "message": "Controleer op AI"
+  },
+  "menuGrammar": {
+    "message": "Controleer grammatica"
+  }
+}

@@ -2,14 +2,14 @@
 
 Send selected text from any web page to [AI Humanizer Lab](https://aihumanizerlab.com): humanize stiff AI drafts, paraphrase passages, check grammar, or run AI detection.
 
-Plain Manifest V3 with no build step and no external dependencies. Compatible with Chrome, Microsoft Edge, Brave, Arc, and Firefox 109+.
+Plain Manifest V3 with no build step and no external dependencies. Compatible with Chrome, Microsoft Edge, Brave, Arc, and Firefox 140+.
 
 ## Features
 
 - **Context menu:** Highlight text on any page, right-click, open **AI Humanizer Lab**, and pick a tool.
 - **Clean popup:** Select text (or paste it), choose one of four tools (Humanize, Paraphrase, AI Detector, Grammar), see live word count, and open it pre-filled on the site.
 - **Privacy-first transport:** Selected text travels in the `#text=` URL hash fragment, which browsers do not send in server requests or access logs.
-- **7 interface locales:** English, Spanish, Portuguese (Brazil), French, German, Russian, and Arabic.
+- **11 interface locales:** English, Spanish, Portuguese (Brazil), French, German, Russian, Arabic, Polish, Dutch, Swedish, and Korean.
 - **Light and dark mode:** Automatically matches your system theme.
 - **Zero tracking:** No host permissions, no background network calls, no content scripts injected into pages.
 

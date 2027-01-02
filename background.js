@@ -1,11 +1,6 @@
 /**
- * AI Humanizer Lab: background worker.
- *
- * Context-menu flow: right-click a selection -> AI Humanizer Lab -> tool.
- * Opens the tool page with the text pre-filled via the #text= hash fragment
- * (same channel as the popup's "Run on site"). The fragment never reaches a
- * server, so the selected text stays out of access logs. No credentials, no
- * API keys, no network calls from the extension itself.
+ * Opens a tool page with the selection in the #text= fragment, which never reaches a server
+ * log. No keys, no network calls.
  */
 
 const DEFAULT_API_BASE = 'https://aihumanizerlab.com';

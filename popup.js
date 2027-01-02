@@ -1,13 +1,6 @@
 /**
- * AI Humanizer Lab: popup logic.
- *
- * Two flows:
- *  1. "Open in AI Humanizer Lab" (default): opens the tool page with the text
- *     pre-filled via the #text= hash fragment. Everything (reCAPTCHA, history)
- *     stays on the site, so the extension never needs credentials or API keys.
- *  2. "Direct API": POSTs to {apiBase}/api/v1/{tool}. Meant for self-hosted
- *     deployments without reCAPTCHA. Against the public site the call is
- *     rejected and the error directs users back to the site flow.
+ * "Open" passes the text in the #text= fragment. "Direct API" is for self-hosted copies
+ * without reCAPTCHA.
  */
 
 const DEFAULT_API_BASE = 'https://aihumanizerlab.com';

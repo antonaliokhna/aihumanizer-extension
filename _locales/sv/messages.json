@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "AI Humanizer Lab: Humanizer, Detektor, Grammatik"
+  },
+  "extShortName": {
+    "message": "AI Humanizer"
+  },
+  "extDescription": {
+    "message": "Markera text på valfri sida för att göra den mer mänsklig, parafrasera, kontrollera grammatik eller köra AI-detektering."
+  },
+  "menuHumanize": {
+    "message": "Gör texten mer mänsklig"
+  },
+  "menuParaphrase": {
+    "message": "Parafrasera texten"
+  },
+  "menuDetect": {
+    "message": "Kontrollera för AI"
+  },
+  "menuGrammar": {
+    "message": "Kontrollera grammatik"
+  }
+}

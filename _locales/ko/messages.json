@@ -1,0 +1,23 @@
+{
+  "extName": {
+    "message": "AI Humanizer Lab: 휴머나이저, AI 탐지, 맞춤법"
+  },
+  "extShortName": {
+    "message": "AI Humanizer"
+  },
+  "extDescription": {
+    "message": "웹페이지의 텍스트를 선택해 자연스럽게 다듬고, 문장을 바꾸고, 맞춤법 검사나 AI 탐지를 바로 실행하세요."
+  },
+  "menuHumanize": {
+    "message": "이 글 자연스럽게 다듬기"
+  },
+  "menuParaphrase": {
+    "message": "이 글 문장 다듬기"
+  },
+  "menuDetect": {
+    "message": "AI 여부 확인"
+  },
+  "menuGrammar": {
+    "message": "맞춤법 검사"
+  }
+}
